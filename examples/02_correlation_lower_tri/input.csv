@@ -1,0 +1,6 @@
+variable,v1_c,gen_wind,gen_solar,temperature,cloudiness
+v1_c,1.0,,,,
+gen_wind,-0.234,1.0,,,
+gen_solar,0.117,-0.045,1.0,,
+temperature,-0.567,0.089,0.456,1.0,
+cloudiness,0.122,-0.034,-0.789,-0.211,1.0

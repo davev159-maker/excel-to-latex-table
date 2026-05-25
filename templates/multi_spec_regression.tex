@@ -1,0 +1,21 @@
+% Template: multi-specification regression table.
+% Placeholders {{CAPTION}}, {{LABEL}}, {{HEADER_ROW}}, {{COLSPEC}}, {{BODY}}, {{FE_ROWS}},
+% {{STATS_ROWS}}.
+\begin{table}[t]
+\caption{{{CAPTION}}}
+\label{{{LABEL}}}
+\centering
+\begin{tabular}{{{COLSPEC}}}
+\toprule
+{{HEADER_ROW}} \\
+\midrule
+{{BODY}}
+\midrule
+{{FE_ROWS}}
+{{STATS_ROWS}}
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+\textit{Note:} Standard errors in parentheses. \sym{*} $p<0.10$, \sym{**} $p<0.05$, \sym{***} $p<0.01$.
+\end{flushleft}
+\end{table}

@@ -1,0 +1,22 @@
+% Template: quantile regression table.
+% Placeholders {{CAPTION}}, {{LABEL}}, {{HEADER_ROW}}, {{COLSPEC}}, {{BODY}}, {{N_ROW}},
+% {{PSEUDO_R2_ROW}}.
+\begin{table}[t]
+\caption{{{CAPTION}}}
+\label{{{LABEL}}}
+\centering
+\begin{tabular}{{{COLSPEC}}}
+\toprule
+{{HEADER_ROW}} \\
+\midrule
+{{BODY}}
+\midrule
+{{N_ROW}}
+{{PSEUDO_R2_ROW}}
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+\textit{Note:} Quantile regression coefficients with bootstrapped standard errors in parentheses.
+\sym{*} $p<0.10$, \sym{**} $p<0.05$, \sym{***} $p<0.01$.
+\end{flushleft}
+\end{table}

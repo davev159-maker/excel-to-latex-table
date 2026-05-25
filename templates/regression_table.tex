@@ -1,0 +1,21 @@
+% Template: single-specification regression table.
+% Placeholders {{CAPTION}}, {{LABEL}}, {{DEPVAR}}, {{COLSPEC}}, {{BODY}}, {{N}}, {{R2}}.
+% The generator (scripts/generate_latex.py) emits a concrete instance of this layout.
+\begin{table}[t]
+\caption{{{CAPTION}}}
+\label{{{LABEL}}}
+\centering
+\begin{tabular}{{{COLSPEC}}}
+\toprule
+                  & \multicolumn{1}{c}{{{DEPVAR}}} \\
+\midrule
+{{BODY}}
+\midrule
+Observations      & {{N}} \\
+$R^2$             & {{R2}} \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\footnotesize
+\textit{Note:} Standard errors in parentheses. \sym{*} $p<0.10$, \sym{**} $p<0.05$, \sym{***} $p<0.01$.
+\end{flushleft}
+\end{table}

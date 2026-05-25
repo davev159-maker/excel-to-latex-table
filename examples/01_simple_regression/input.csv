@@ -1,0 +1,7 @@
+variable,coef,se,pvalue
+temperature_l1,0.12345678,0.04567,0.003
+gen_wind,-0.00892,0.00671,0.184
+gen_solar,0.0234,0.00834,0.005
+cloudiness,0.0567,0.0123,0.000
+Observations,8760,,
+R2,0.421,,
